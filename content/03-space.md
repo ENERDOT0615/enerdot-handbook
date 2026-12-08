@@ -30,9 +30,17 @@
 
 
 @@ id=workspace | cat=space | group=공간 | icon=🏢 | title=업무 공간 | url=https://app.notion.com/p/bd8f27eee1b74ac1a42797de100a99f8 | new=2026-12-08
-@summary 회의실 예약·에티켓, 내방객 안내, OA 테이블, 복합기·스캔 설정, 바코드 프린터, 폰부스, 옷장 이용법입니다.
-@kw 회의실 예약 구글캘린더 화상회의 M2 M3 내방객 손님 고객 OA 복합기 프린터 프린트 스캔 바코드 폰부스 옷장 청소기 파쇄 사무용품 A4
+@summary 구역별 와이파이, 회의실 예약·에티켓, 내방객 안내, OA 테이블, 복합기·스캔 설정, 바코드 프린터, 폰부스, 옷장 이용법입니다.
+@kw 와이파이 wifi 비밀번호 게스트 guest 인터넷 회의실 예약 구글캘린더 화상회의 M2 M3 내방객 손님 고객 OA 복합기 프린터 프린트 스캔 바코드 폰부스 옷장 청소기 파쇄 사무용품 A4
 - 업무 공간은 누구나 쓰는 공용 공간이에요. 다음 사람을 위해 뒷정리를 깔끔하게 해 주세요.
+## 구역별 와이파이
+@img assets/wifi-map.jpg | 구역별 와이파이 배치도
+| 와이파이 (ID) | 비밀번호 (PW) |
+| enerdot_tech | envision_tech |
+| enerdot_office1 | envision_bd |
+| enerdot_office2 | envision_88 |
+| enerdot_guest | enerdot2026! |
+- 내 자리 구역의 와이파이는 위 배치도에서 확인해요. 이미지를 누르면 크게 볼 수 있어요.
 ## 회의실
 - 회의실은 총 6개예요. 예약 전 가이드라인과 에티켓을 꼭 읽어 주세요. → [[meeting]]
 @img assets/notion/workspace/01.png | 사무실 평면도와 회의실 위치 (S1·S2 4인, M1·M2 6인, M3 8인, CR 16인+, 화상회의 가능: M2·M3)
