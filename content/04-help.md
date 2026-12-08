@@ -3,7 +3,7 @@
 @@ id=seal | cat=help | group=결재 관련 업무 | icon=🆗 | title=인감 날인 | url=https://app.notion.com/p/ff3067f47fa64beab98fe3065a1b69ac
 @summary 견적서, 발주서, 계약서 등 회사 인감 날인이 필요할 때 신청하는 방법입니다.
 @kw 인감 날인 도장 직인 견적서 발주서 계약서 협약서 합의서 공문 전자계약 문서양식 법률자문
-- 실무에 필요한 각종 문서 양식은 공유 폴더(구글 드라이브)에서 내려받아 쓸 수 있어요. (Notion 원문 링크)
+- 실무에 필요한 각종 문서 양식은 [공유 폴더 (구글 드라이브)](https://drive.google.com/drive/folders/1fD9ZXUagoKMVBQJlPxP9gt0FNenB8l-n?usp=sharing)에서 내려받아 쓸 수 있어요.
 @img assets/notion/seal/01.jpg | 문서 날인 & 법률 자문 요청 가이드 표지
 @img assets/notion/seal/02.jpg | 문서 날인 프로세스 한눈에 보기 (STEP 1~5)
 @img assets/notion/seal/03.jpg | STEP 1 플렉스 전자결재 상신하기 (문서 날인·법률자문 양식 선택과 내용 작성)
@@ -132,7 +132,7 @@
 @@ id=trip | cat=help | group=업무 지원 | icon=🚃 | title=외근/출장 | url=https://app.notion.com/p/106747dc0fd2455f91125cbc6f9c10fe
 @summary 외근과 출장의 구분, 지역별 인원·이동수단, 교통편, 출장여비 기준과 출장품의서 마감입니다.
 @kw 외근 출장 출장비 여비 식비 일비 숙박 숙박비 교통비 교통카드 카카오T 쏘카 택시 KTX 철도 렌터카 제주 출장품의서 2인1조
-- 출장 규정 원문(구글 문서)은 꼭 읽어 주세요. (Notion 원문 링크)
+- [출장 규정 원문 (구글 문서)](https://docs.google.com/document/d/1YC2G9_E9CGh82YY7FRy8DcLFkq-P9kTvwT4iLqqUzn0/edit)은 꼭 읽어 주세요.
 - 외근/출장 일정이 생기면 플렉스에서 근무일정을 등록하고 소속 팀장 승인을 받은 뒤 수행해요. → [[flex]]
 - 업무 중 개인 지출이 있었다면 비용 환급을 신청해요. → [[refund]]
 ## 외근과 출장 구분
