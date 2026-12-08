@@ -229,17 +229,29 @@
 ! 내부 보안 정책상 ‘confidential’ 또는 ‘대외비’ 표기 자료는 전부 또는 일부를 무단으로 제3자에게 공개할 수 없어요.
 
 
-@@ id=chatgpt | cat=start | group=협업툴 101 | icon=🤖 | title=AI Tool (ChatGPT, Claude) | url=https://app.notion.com/p/1cb06d84bbf480a09646dacf08e8b2aa | new=2026-11-02
+@@ id=chatgpt | cat=start | group=협업툴 101 | icon=🤖 | title=AI Tool (ChatGPT, Claude) | url=https://app.notion.com/p/1cb06d84bbf480a09646dacf08e8b2aa | new=2026-12-08
 @summary ChatGPT와 Claude의 신청 방법과 이용 규칙, 보안 유의사항입니다.
-@kw ChatGPT GPT AI 챗GPT Claude 클로드 계정 신청 공유계정 프로젝트 보안 개인정보 저작권
+@kw ChatGPT GPT AI 챗GPT Claude 클로드 계정 신청 계정문의 프로젝트 만들기 보안 개인정보 저작권
+%% 계정 정보(계정 주소·부여 대상)는 Henry 요청으로 싣지 않아요(2026-12-08). 노션 동기화 때도 다시 넣지 마세요.
 - 업무 효율을 위해 ChatGPT와 Claude 사용을 지원해요.
 - 사용이 필요하면 **flex > 워크플로우 > 계정 신청**으로 신청해 주세요.
 ## 이용 규칙
-- 실무자별·주제별 대화 이력은 ‘프로젝트’로 관리해요. ChatGPT 공유계정의 프로젝트 생성/삭제 권한은 각 계정 담당 그룹장에게 있고, Claude도 좌측 메뉴 ‘프로젝트(Projects)’에서 똑같이 만들 수 있어요.
-@img assets/notion/chatgpt/01.png | ChatGPT 화면 예시 1: 좌측 메뉴 선택
-@img assets/notion/chatgpt/02.png | ChatGPT 화면 예시 2: 프로젝트 옆 ‘+’로 신규 프로젝트 생성
+- 실무자별·주제별 대화 이력은 ‘프로젝트’로 관리해요. ChatGPT 공유계정의 프로젝트 생성/삭제 권한은 각 계정 담당 그룹장에게 있어요.
 - ChatGPT, Claude 모두 유료 버전도 입력 한도가 있으니 무분별한 사용을 자제해 주세요.
 ! 개인 용도나 업무 무관·상업적 용도로 쓰면 계정이 즉시 비활성화돼요.
+## 프로젝트 만들기 (웹 화면)
+- 아래 제목을 누르면 화면 안내가 펼쳐져요. 화면은 이해를 돕기 위한 예시라 실제와 조금 다를 수 있어요.
++++ ChatGPT에서 프로젝트 만들기
+1. 왼쪽 메뉴의 **프로젝트** 아래 **새 프로젝트**를 눌러요.
+2. 프로젝트 이름을 적고 **프로젝트 만들기**를 눌러요.
+@img assets/notion/chatgpt/chatgpt-web-01.png | 1단계: 왼쪽 메뉴에서 ‘새 프로젝트’ 누르기
+@img assets/notion/chatgpt/chatgpt-web-02.png | 2단계: 이름을 적고 ‘프로젝트 만들기’ 누르기
++++ Claude에서 프로젝트 만들기
+1. 왼쪽 메뉴에서 **프로젝트**를 눌러요.
+2. 오른쪽 위 **+ 새 프로젝트**를 눌러요.
+3. 프로젝트 이름과 설명을 적고 **프로젝트 만들기**를 눌러요.
+@img assets/notion/chatgpt/claude-web-01.png | 1~2단계: 왼쪽 ‘프로젝트’ → 오른쪽 위 ‘+ 새 프로젝트’
+@img assets/notion/chatgpt/claude-web-02.png | 3단계: 이름·설명을 적고 ‘프로젝트 만들기’ 누르기
 ## 이용 시 유의사항
 - 회사 또는 개인정보(직원·고객사 이름, 연락처 등) 입력 금지
 - 다자간 계약서, 합의서 등 법적 효력이 있는 문서 업로드 금지
@@ -248,11 +260,5 @@
 - 서버 IP, ID, PW 등 세부 소스코드 입력 금지
 - AI 생성 콘텐츠의 저작권·법적 기준을 지키고, 상업적 사용 전 허가 여부를 검토해요.
 - ChatGPT, Claude 등 AI는 틀린 정보를 만들 수 있으니 출처를 꼭 확인한 뒤 외부에 공유해요.
-- 보안을 위해 ChatGPT 공유계정 비밀번호는 분기별(또는 90일 이내) 바뀔 수 있고, 대화 기록도 삭제될 수 있어요.
-## 계정 정보 – ChatGPT (부서별 공유계정)
-| 부여 대상 | 계정 | 계정 문의 |
-| 플랫폼개발그룹 | dev@enerdot.co.kr | CoS실 Henry |
-| 사업개발그룹 | biz@enerdot.co.kr | CoS실 Henry |
-| PO그룹 | po@enerdot.co.kr | CoS실 Henry |
-- 공유받은 계정 정보는 다른 부서원과 공유하지 말아 주세요.
-- 본인 회사 이메일 계정으로 로그인해요. (마지막 업데이트: 2026-11)
+## 계정 문의
+- 계정 관련 문의는 **CoS실 Henry**에게 해 주세요.
