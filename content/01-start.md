@@ -19,7 +19,7 @@
 - 명함, 도서 구매, 교육 신청, 퀵 발송 → [[hr]]
 - 경력증명서/재직증명서 발급 → [[flex]]
 ## 복지
-- 도서 현황 및 대여: 사내 도서 목록 구글 시트(Notion 원문 링크 참고)
+- 도서 현황 및 대여: [사내 도서 목록 (구글 시트)](https://docs.google.com/spreadsheets/d/19GVWLSbO795GxH0wxpUVxH_XE996RmuuuRrxaKSPRGQ/edit?usp=sharing)
 
 
 @@ id=onboarding | cat=start | group=신규 입사자 가이드 | icon=👏 | title=온보딩 미션 | url=https://app.notion.com/p/76510e36d4dc46a7afd66e967d01265e

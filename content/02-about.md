@@ -79,7 +79,7 @@
 @@ id=teams | cat=about | group=Team 소개 | icon=👩‍👩‍👧‍👦 | title=그룹/팀 소개 | url=https://app.notion.com/p/49828c46bd88462a94ed94c69b878653
 @summary 그룹·팀별 업무와 총괄, 조직도·자리배치도·구성원 연락처 링크입니다.
 @kw 조직도 팀 그룹 자리배치도 자리 연락처 CoS BO CO 플랫폼개발 솔루션 플랫폼기획 AX 전략기획 시스템개발 PO 에너지금융 사업개발 에너지인프라 HR 재무 회계 마케팅
-- 구성원 자리배치도 (구글 슬라이드), 조직도 및 구성원 연락처 (구글 시트)는 Notion 원문 링크에서 확인해요.
+- [구성원 자리배치도 (구글 슬라이드)](https://docs.google.com/presentation/d/1EzPmq8GbqmG_w2hjSvOme9_FMlVZIJ6TO6v5inw44oM/edit?usp=sharing)와 [조직도 및 구성원 연락처 (구글 시트)](https://docs.google.com/spreadsheets/d/1HgRGvMrPgl7zKEQjLqwcG2Ca56qDKmoewxuj2iGO9hM/edit?gid=72012006)에서 확인해요.
 - [에너닷 조직도 (PDF, 2026.09.01 v1)](assets/notion/teams/01-org-chart.pdf)
 - 구성원 연락처는 잔디에서도 확인할 수 있어요.
 @img assets/notion/teams/01.png | 잔디 조직도 화면에서 구성원 연락처를 확인하는 예시
