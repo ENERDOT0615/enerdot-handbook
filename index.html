@@ -208,7 +208,7 @@ const searchIcon='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
 function home(){
   document.body.classList.remove('inner');
   let h=adminBar()+`<section class="hero"><p class="eyebrow">에너닷 생활백서</p><h1>무엇이 궁금하세요?</h1>
-  <div class="sbox">${searchIcon}<input id="q1" type="search" placeholder="예: 법인카드 영수증, 연차, 출장비, 와이파이" aria-label="생활백서 검색" autocomplete="off"></div>
+  <div class="sbox">${searchIcon}<input id="q1" type="search" placeholder="예: 법인카드 영수증, 연차, 출장비, 회의실" aria-label="생활백서 검색" autocomplete="off"></div>
   <p class="hint">제목뿐 아니라 ${DATA.length}개 페이지의 본문 전체에서 찾아요.</p>
   <div class="sit"><h2>이럴 땐 여기</h2><div class="chips">${SIT.map(([l,id])=>`<a class="chip" href="#${id}">${l}</a>`).join('')}</div></div></section>
   <section class="homeres" id="homeRes" hidden></section>
