@@ -85,3 +85,6 @@
 - `const CATS=[ … ]`: 카테고리 이름과 순서.
 - `const SNAPSHOT=`: 첫 화면 맨 아래 문구.
 - `const FILES=[ … ]`: 내용 파일을 새로 추가했다면 여기에도 파일 이름을 넣어요.
+
+## 첫 화면 배경 영상
+- `assets/hero-solar.mp4`(960×540), 정지 이미지 `assets/hero-solar.jpg`: Pexels 무료 영상 https://www.pexels.com/video/8851164/ (Pexels 라이선스, 상업적 사용 가능)

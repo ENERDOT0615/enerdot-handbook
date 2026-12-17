@@ -56,10 +56,13 @@ body.inner .top .sbox{display:block}
 .admin b{font-weight:700}
 .admin a{font-weight:700}
 /* home */
-.hero{position:relative;overflow:hidden;margin-top:20px;background:#EAF5FD url(assets/hero-solar.svg) no-repeat right bottom/cover;color:#051F2C;border-radius:20px;padding:56px 48px 44px;border:1px solid #E1E6EB}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(247,251,254,.94) 0%,rgba(247,251,254,.82) 42%,rgba(247,251,254,0) 68%);pointer-events:none}
+.hero{position:relative;overflow:hidden;margin-top:20px;background:#EAF5FD url(assets/hero-solar.jpg) no-repeat center/cover;color:#051F2C;border-radius:20px;padding:56px 48px 44px;border:1px solid #E1E6EB}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(247,251,254,.94) 0%,rgba(247,251,254,.8) 45%,rgba(247,251,254,.1) 75%);pointer-events:none}
 @media(max-width:760px){.hero::before{background:linear-gradient(180deg,rgba(247,251,254,.9) 0%,rgba(247,251,254,.78) 70%,rgba(247,251,254,.35) 100%)}}
 .hero>*{position:relative;z-index:1}
+.hero .hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
+.hero::before{z-index:1}
+@media (prefers-reduced-motion:reduce){.hero .hv{display:none}}
 .hero .eyebrow{color:#00855C;font-size:15px;margin:0 0 6px;font-weight:700}
 .hero h1{font-size:clamp(30px,5vw,46px);line-height:1.25;margin:0 0 22px;font-weight:800;letter-spacing:-.035em}
 .hero .sbox{max-width:620px}
@@ -208,7 +211,7 @@ const searchIcon='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
 
 function home(){
   document.body.classList.remove('inner');
-  let h=adminBar()+`<section class="hero"><p class="eyebrow">에너닷 생활백서</p><h1>무엇이 궁금하세요?</h1>
+  let h=adminBar()+`<section class="hero"><video class="hv" autoplay muted loop playsinline preload="auto" poster="assets/hero-solar.jpg" aria-hidden="true" tabindex="-1"><source src="assets/hero-solar.mp4" type="video/mp4"></video><p class="eyebrow">에너닷 생활백서</p><h1>무엇이 궁금하세요?</h1>
   <div class="sbox">${searchIcon}<input id="q1" type="search" placeholder="예: 법인카드 영수증, 연차, 출장비, 회의실" aria-label="생활백서 검색" autocomplete="off"></div>
   <p class="hint">제목뿐 아니라 ${DATA.length}개 페이지의 본문 전체에서 찾아요.</p>
   <div class="sit"><h2>이럴 땐 여기</h2><div class="chips">${SIT.map(([l,id])=>`<a class="chip" href="#${id}">${l}</a>`).join('')}</div></div></section>
