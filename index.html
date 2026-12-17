@@ -56,20 +56,21 @@ body.inner .top .sbox{display:block}
 .admin b{font-weight:700}
 .admin a{font-weight:700}
 /* home */
-.hero{position:relative;overflow:hidden;margin-top:20px;background:var(--navy);color:var(--on-navy);border-radius:20px;padding:56px 48px 44px}
-.hero::after{content:"";position:absolute;right:-60px;bottom:-40px;width:440px;height:347px;background:url(assets/symbol.png) no-repeat center/contain;opacity:.95;pointer-events:none}
+.hero{position:relative;overflow:hidden;margin-top:20px;background:#EAF5FD url(assets/hero-solar.svg) no-repeat right bottom/cover;color:#051F2C;border-radius:20px;padding:56px 48px 44px;border:1px solid #E1E6EB}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(247,251,254,.94) 0%,rgba(247,251,254,.82) 42%,rgba(247,251,254,0) 68%);pointer-events:none}
+@media(max-width:760px){.hero::before{background:linear-gradient(180deg,rgba(247,251,254,.9) 0%,rgba(247,251,254,.78) 70%,rgba(247,251,254,.35) 100%)}}
 .hero>*{position:relative;z-index:1}
-.hero .eyebrow{color:var(--on-navy-muted);font-size:15px;margin:0 0 6px;font-weight:500}
+.hero .eyebrow{color:#00855C;font-size:15px;margin:0 0 6px;font-weight:700}
 .hero h1{font-size:clamp(30px,5vw,46px);line-height:1.25;margin:0 0 22px;font-weight:800;letter-spacing:-.035em}
 .hero .sbox{max-width:620px}
-.hero .sbox input{font-size:18px;padding:16px 20px 16px 50px;border:0;background:#FFFFFF;color:#0E1E2C;box-shadow:0 0 0 4px rgba(255,255,255,.12)}
+.hero .sbox input{font-size:18px;padding:16px 20px 16px 50px;border:0;background:#FFFFFF;color:#0E1E2C;box-shadow:0 0 0 1px #E1E6EB,0 6px 20px rgba(5,31,44,.10)}
 .hero .sbox input:focus{box-shadow:0 0 0 4px var(--green)}
 .hero .sbox svg{color:#5A6776}
 .hero .sbox svg{left:19px;width:20px;height:20px}
-.hint{color:var(--on-navy-muted);font-size:14px;margin:12px 0 0}
+.hint{color:#5E6B78;font-size:14px;margin:12px 0 0}
 .sit{margin:30px 0 0;max-width:640px}
-.hero .sit h2{color:var(--on-navy-muted)}
-.hero .chip{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22);color:#fff}
+.hero .sit h2{color:#051F2C}
+.hero .chip{background:rgba(255,255,255,.88);border-color:#E1E6EB;color:#051F2C;backdrop-filter:blur(2px)}
 .hero .chip:hover{background:var(--green);border-color:var(--green);color:#fff}
 .sit h2,.cats h2{font-size:15px;font-weight:700;color:var(--muted);margin:0 0 12px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
