@@ -6,7 +6,6 @@
 - 실무에 필요한 각종 문서 양식은 [공유 폴더 (구글 드라이브)](https://drive.google.com/drive/folders/1fD9ZXUagoKMVBQJlPxP9gt0FNenB8l-n?usp=sharing)에서 내려받아 쓸 수 있어요.
 @img assets/notion/seal/01.jpg | 문서 날인 & 법률 자문 요청 가이드 표지
 @img assets/notion/seal/04.jpg | STEP 2~3 총무담당자 날인 요청, 양사 날인 후 스캔·실물 보관
-@img assets/notion/seal/05.jpg | STEP 4 스캔본 구글 설문폼 작성하기
 ## 신청 순서
 1. **Office > 결재 > [양식 기안]**에서 ‘문서 날인’ 양식을 작성해 상신해요. (법률 검토는 ‘법률 자문’ 양식)
 2. 승인이 끝나면 총무 담당자(Henry)에게 날인을 요청해요.
