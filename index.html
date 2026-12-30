@@ -187,8 +187,8 @@ const CATS=[
  {k:'help',n:'도움이 필요하다면'},{k:'work',n:'우리가 일하는 방식'},{k:'fun',n:'우리가 즐기는 방식'}];
 const SIT=[
  ['법인카드를 썼어요','card'],['개인 돈으로 결제했어요','refund'],['연차·반차 쓰고 싶어요','leave'],
- ['출장 가요','trip'],['야근했어요','overtime'],['출퇴근 기록이 빠졌어요','flex'],
- ['재직증명서가 필요해요','flex'],['회의실 잡아요','workspace'],['법인차량 쓸래요','car'],
+ ['출장 가요','trip'],['야근했어요','overtime'],['출퇴근 기록이 빠졌어요','zenione'],
+ ['재직증명서가 필요해요','zenione'],['회의실 잡아요','workspace'],['법인차량 쓸래요','car'],
  ['택배·퀵 보내요','post'],['손님이 와요','etiquette'],['세금계산서 발행','invoice'],
  ['도장 찍어야 해요','seal'],['재택근무 해요','remote'],['경조사가 생겼어요','welfare']];
 let byId={};
@@ -316,7 +316,8 @@ function renderSearch(v){
 let tm2;
 document.getElementById('q2').addEventListener('input',e=>{clearTimeout(tm2);tm2=setTimeout(()=>{const v=e.target.value;if(v.trim())renderSearch(v);else route()},120)});
 function route(){
-  const h=decodeURIComponent(location.hash.slice(1));
+  let h=decodeURIComponent(location.hash.slice(1));
+  if(h==='flex'){h='zenione';history.replaceState(null,'','#zenione');} // 예전 링크 연결
   if(h==='check')checkList();else if(byId[h])page(h);else{home();}
   if(!byId[h]&&h!=='check')document.getElementById('q2').value='';
 }
