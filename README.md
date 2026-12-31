@@ -87,4 +87,13 @@
 - `const FILES=[ … ]`: 내용 파일을 새로 추가했다면 여기에도 파일 이름을 넣어요.
 
 ## 첫 화면 배경 영상
-- `assets/hero-solar.mp4`(960×540), 정지 이미지 `assets/hero-solar.jpg`: Pexels 무료 영상 https://www.pexels.com/video/8851164/ (Pexels 라이선스, 상업적 사용 가능)
+접속한 시각에 따라 영상과 인사말이 바뀌어요. 시각과 문구는 `index.html`의 `const HERO=[ … ]`에서 고쳐요.
+
+| 시각 | 파일 (`assets/`, 정지 이미지는 같은 이름의 `.jpg`) | 원본 |
+|---|---|---|
+| 6~11시 | `hero-morning.mp4` | https://www.pexels.com/video/3121407/ |
+| 11~17시 | `hero-day.mp4` | https://www.pexels.com/video/7044793/ |
+| 17~20시 | `hero-evening.mp4` (좌우 반전) | https://www.pexels.com/video/37522115/ |
+| 20~6시 | `hero-night.mp4` | https://www.pexels.com/video/26690702/ |
+
+모두 Pexels 무료 영상이에요(상업적 사용 가능). 소리는 없고, 이어서 반복되도록 편집했어요.

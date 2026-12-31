@@ -56,14 +56,14 @@ body.inner .top .sbox{display:block}
 .admin b{font-weight:700}
 .admin a{font-weight:700}
 /* home */
-.hero{position:relative;overflow:hidden;margin-top:20px;background:#EAF5FD url(assets/hero-solar.jpg) no-repeat center/cover;color:#051F2C;border-radius:20px;padding:56px 48px 44px;border:1px solid #E1E6EB}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(247,251,254,.94) 0%,rgba(247,251,254,.8) 45%,rgba(247,251,254,.1) 75%);pointer-events:none}
-@media(max-width:760px){.hero::before{background:linear-gradient(180deg,rgba(247,251,254,.9) 0%,rgba(247,251,254,.78) 70%,rgba(247,251,254,.35) 100%)}}
+.hero{position:relative;overflow:hidden;margin-top:20px;background:#051F2C no-repeat center/cover;color:#fff;border-radius:20px;padding:56px 48px 44px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,31,44,.8) 0%,rgba(5,31,44,.45) 55%,rgba(5,31,44,.05) 90%);pointer-events:none}
+@media(max-width:760px){.hero::before{background:rgba(5,31,44,.6)}}
 .hero>*{position:relative;z-index:1}
 .hero .hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
 .hero::before{z-index:1}
 @media (prefers-reduced-motion:reduce){.hero .hv{display:none}}
-.hero .eyebrow{color:#00855C;font-size:15px;margin:0 0 6px;font-weight:700}
+.hero .eyebrow{color:#fff;font-size:18px;margin:0 0 6px;font-weight:600}
 .hero h1{font-size:clamp(30px,5vw,46px);line-height:1.25;margin:0 0 22px;font-weight:800;letter-spacing:-.035em}
 .hero .sbox{max-width:620px}
 .hero .sbox input{font-size:18px;padding:16px 20px 16px 50px;border:0;background:#FFFFFF;color:#0E1E2C;box-shadow:0 0 0 1px #E1E6EB,0 6px 20px rgba(5,31,44,.10)}
@@ -72,8 +72,8 @@ body.inner .top .sbox{display:block}
 .hero .sbox svg{left:19px;width:20px;height:20px}
 .hint{color:#5E6B78;font-size:14px;margin:12px 0 0}
 .sit{margin:30px 0 0;max-width:640px}
-.hero .sit h2{color:#051F2C}
-.hero .chip{background:rgba(255,255,255,.88);border-color:#E1E6EB;color:#051F2C;backdrop-filter:blur(2px)}
+.hero .sit h2,.hero .hint{color:#fff}
+.hero .chip{background:rgba(255,255,255,.94);border-color:#E1E6EB;color:#051F2C;backdrop-filter:blur(2px)}
 .hero .chip:hover{background:var(--green);border-color:var(--green);color:#fff}
 .sit h2,.cats h2{font-size:15px;font-weight:700;color:var(--muted);margin:0 0 12px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -191,6 +191,9 @@ const SIT=[
  ['재직증명서가 필요해요','zenione'],['회의실 잡아요','workspace'],['법인차량 쓸래요','car'],
  ['택배·퀵 보내요','post'],['손님이 와요','etiquette'],['세금계산서 발행','invoice'],
  ['도장 찍어야 해요','seal'],['경조사가 생겼어요','welfare']];
+// 첫 화면 영상과 인사말: [시작 시각, 영상 이름, 인사말]. 0~5시는 마지막 줄(밤)이 이어져요.
+const HERO=[[6,'morning','좋은 아침이에요'],[11,'day','오늘도 좋은 하루 보내세요'],[17,'evening','오늘도 수고했어요'],[20,'night','늦은 시간까지 고생 많아요']];
+const heroNow=()=>{const t=new Date().getHours();return (HERO.filter(x=>t>=x[0]).pop()||HERO[HERO.length-1]).slice(1)};
 let byId={};
 const app=document.getElementById('app');
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -211,7 +214,8 @@ const searchIcon='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
 
 function home(){
   document.body.classList.remove('inner');
-  let h=adminBar()+`<section class="hero"><video class="hv" autoplay muted loop playsinline preload="auto" poster="assets/hero-solar.jpg" aria-hidden="true" tabindex="-1"><source src="assets/hero-solar.mp4" type="video/mp4"></video><p class="eyebrow">에너닷 생활백서</p><h1>무엇이 궁금하세요?</h1>
+  const [hv,hi]=heroNow();
+  let h=adminBar()+`<section class="hero" style="background-image:url(assets/hero-${hv}.jpg)"><video class="hv" autoplay muted loop playsinline preload="auto" poster="assets/hero-${hv}.jpg" aria-hidden="true" tabindex="-1"><source src="assets/hero-${hv}.mp4" type="video/mp4"></video><p class="eyebrow">${hi}</p><h1>무엇이 궁금하세요?</h1>
   <div class="sbox">${searchIcon}<input id="q1" type="search" placeholder="예: 법인카드 영수증, 연차, 출장비, 회의실" aria-label="생활백서 검색" autocomplete="off"></div>
   <p class="hint">제목뿐 아니라 ${DATA.length}개 페이지의 본문 전체에서 찾아요.</p>
   <div class="sit"><h2>이럴 땐 여기</h2><div class="chips">${SIT.map(([l,id])=>`<a class="chip" href="#${id}">${l}</a>`).join('')}</div></div></section>
