@@ -209,7 +209,7 @@
 - 쏘카존과 G car존 위치는 제한이 없어요.
 - [카카오T 비즈니스 이용 가이드 (PDF)](assets/notion/trip/01-kakaot-business-guide.pdf)
 - [쏘카 비즈니스 구성원 가이드 (PDF)](assets/notion/trip/02-socar-business-guide.pdf)
-- G car 비즈니스 구성원 가이드는 CoS실에 요청해 주세요.
+- [G car 비즈니스 구성원 가이드 (PDF, 회사 계정 로그인 필요)](https://drive.google.com/file/d/1CZtrUqigvS2oes2qyieU6cD-nRQut8aZ/view?usp=sharing)
 ## 숙박비
 | 지역 | 1박 한도 |
 | 국내 | 7만원 |
