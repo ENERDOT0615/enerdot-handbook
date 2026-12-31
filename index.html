@@ -133,6 +133,7 @@ blockquote{margin:0 0 16px;padding:4px 0 4px 16px;border-left:3px solid var(--gr
 table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:520px}
 th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 th{background:var(--green-soft);font-weight:700;white-space:nowrap}
+td{text-wrap:pretty}td.k{white-space:nowrap}
 tr:last-child td{border-bottom:0}
 code{background:var(--green-soft);padding:1px 6px;border-radius:4px;font-size:.92em}
 .note{font-size:14.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:28px}
@@ -206,7 +207,7 @@ function inl(s){
   return h;
 }
 const plain=s=>s.replace(/\*\*|`/g,'').replace(/\[([^\[\]]+)\]\(([^\s)]+)\)/g,'$1').replace(/\[\[([\w-]+)\]\]/g,(m,id)=>byId[id]?byId[id].title:'');
-function texts(p){const o=[];const w=bs=>{for(const b of bs){if(b.x)o.push(b.x);if(b.i)o.push(...b.i);if(b.r)b.r.forEach(r=>o.push(r.join(' · ')));if(b.b)w(b.b)}};w(p.blocks);return o.map(plain)}
+function texts(p){const o=[];const w=bs=>{for(const b of bs){if(b.x)o.push(b.x);if(b.i)o.push(...b.i);if(b.r)b.r.forEach(r=>o.push(r.join(' · ').replace(/ \/\/ /g,' ')));if(b.b)w(b.b)}};w(p.blocks);return o.map(plain)}
 let sensN=0,chkN=0;
 function tags(p){let t='';if(p.new)t+='<span class="tag new">업데이트</span>';if(p.sens.length)t+='<span class="tag sen">⚠️ 확인</span>';else if(p.check)t+='<span class="tag chk">내용 확인</span>';return t}
 function adminBar(){if(!chkN)return '';return `<div class="admin" role="note">⚠️ <span><b>공유 전 확인:</b> 원문끼리 내용이 다른 곳 ${chkN}건이 표시돼 있어요.</span><a href="#check">목록 보기</a></div>`}
@@ -259,7 +260,7 @@ function renderBlocks(bs){
     if(b.t==='ul')return '<ul>'+b.i.map(x=>`<li>${inl2(x)}</li>`).join('')+'</ul>';
     if(b.t==='ol')return '<ol>'+b.i.map(x=>`<li>${inl2(x)}</li>`).join('')+'</ol>';
     if(b.t==='ck')return '<ul class="ck">'+b.i.map((x,i)=>`<li><input type="checkbox" aria-label="완료 표시"><span>${inl2(x)}</span></li>`).join('')+'</ul>';
-    if(b.t==='tb'){const[hd,...rs]=b.r;return `<div class="tw"><table><thead><tr>${hd.map(c=>`<th>${inl(c)}</th>`).join('')}</tr></thead><tbody>${rs.map(r=>`<tr>${r.map(c=>`<td>${inl(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
+    if(b.t==='tb'){const[hd,...rs]=b.r;return `<div class="tw"><table><thead><tr>${hd.map(c=>`<th>${inl(c)}</th>`).join('')}</tr></thead><tbody>${rs.map(r=>`<tr>${r.map((c,i)=>`<td${!i&&c.length<15?' class="k"':''}>${inl(c).replace(/ \/\/ /g,'<br>')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
     return '';
   }).join('');
 }
